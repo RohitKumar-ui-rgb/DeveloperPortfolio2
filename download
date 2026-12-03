@@ -1,0 +1,15 @@
+# Python cache and bytecode
+__pycache__/
+*.pyc
+
+# Secrets and local environment files
+.env
+.env.*
+
+# macOS metadata
+.DS_Store
+
+# Editor and temporary files
+.vscode/
+*.swp
+*~

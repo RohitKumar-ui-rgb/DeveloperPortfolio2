@@ -14,10 +14,10 @@ A semester capstone portfolio demonstrating practical skills in Linux, Bash auto
 
 | Question | Folder | Description | Status |
 |---|---|---|---|
-| Q1 — CO1 | [Linux/](Linux/) | System profile, Linux command outputs, and binary number conversion | In progress |
-| Q2 — CO2 | [ShellScripts/](ShellScripts/) | Bash scripts for system reporting and folder backups | Pending |
-| Q3 — CO3 | [API/](API/) | GitHub and JSONPlaceholder API responses with analysis | Pending |
-| Q4 — CO4 | [Portfolio/](Portfolio/) | Technical resume and semester-wise learning roadmap | Pending |
+| Q1 — CO1 | [Linux/](Linux/) | System profile, Linux command outputs, and binary number conversion | 
+| Q2 — CO2 | [ShellScripts/](ShellScripts/) | Bash scripts for system reporting and folder backups | 
+| Q3 — CO3 | [API/](API/) | GitHub and JSONPlaceholder API responses with analysis | 
+| Q4 — CO4 | [Portfolio/](Portfolio/) | Technical resume and semester-wise learning roadmap |
 
 Supporting evidence will be stored in [Screenshots/](Screenshots/).
 
@@ -37,7 +37,6 @@ DeveloperPortfolio/
 ├── Screenshots/
 ├── .gitignore
 ├── README.md
-└── index.html (to be added in Q4)
 ```
 
 ## Evidence and Verification
